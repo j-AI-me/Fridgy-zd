@@ -34,7 +34,7 @@
     "framer-motion": "latest",
     "helmet": "^7.1.0",
     "lucide-react": "^0.454.0",
-    "next": "14.2.16",
+    "next": "14.2.35",
     "openai": "^4.24.1",
     "react": "^18",
     "react-dom": "^18",
